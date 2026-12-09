@@ -14,6 +14,9 @@ result to [`blocklist.txt`](blocklist.txt).
 | [Feodo Tracker](https://feodotracker.abuse.ch/) (abuse.ch) | Botnet command-and-control (C2) servers |
 | [Spamhaus DROP](https://www.spamhaus.org/drop/) | Hijacked netblocks and netblocks run by criminals |
 | [CI Army](https://cinsscore.com/) | IPs with a poor CINS reputation score |
+| [IPsum](https://github.com/stamparm/ipsum) (level 3) | IPs that appear on at least 3 of 30+ public blocklists |
+| [GreenSnow](https://greensnow.co/) | Scanners and brute-force attackers |
+| [Binary Defense](https://www.binarydefense.com/banlist.txt) | Curated list of attackers |
 | [AbuseIPDB](https://www.abuseipdb.com/) | IPs reported at ≥ 90% confidence. Used only when the `ABUSEIPDB_KEY` secret is set |
 
 The `# Sources` line in the file header lists the feeds that actually

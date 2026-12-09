@@ -49,6 +49,19 @@ FEEDS = [
         "name": "CI Army",
         "url": "https://cinsscore.com/list/ci-badguys.txt",
     },
+    {
+        # Aggregate of 30+ feeds; level 3 = IP appears on at least 3 of them.
+        "name": "IPsum (level 3)",
+        "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
+    },
+    {
+        "name": "GreenSnow",
+        "url": "https://blocklist.greensnow.co/greensnow.txt",
+    },
+    {
+        "name": "Binary Defense",
+        "url": "https://www.binarydefense.com/banlist.txt",
+    },
 ]
 
 Network = ipaddress.IPv4Network
